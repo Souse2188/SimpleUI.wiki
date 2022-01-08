@@ -1,4 +1,4 @@
 
 # Start with a blank C# script
 
-![m](/../tutorial/blankscript.png)
+![m](https://github.com/Souse2188/SimpleUI/blob/main/tutorial/blankscript.png)
