@@ -1,3 +1,4 @@
 
 # Start with a blank C# script
-![blankscript](/tutorial/blankscript.png)
+
+![m](/../tutorial/blankscript.png)
